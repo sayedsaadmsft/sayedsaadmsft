@@ -12,12 +12,12 @@ I'm interested in software and data engineering, Azure, and AI. I share how Copi
 
 ### [Forward Deployed Engineer in Security](https://sayedsaadmsft.github.io/fde-security.html)
 
-A practical, interactive guide with **46 practice questions** across coding, system design, and customer conversations, with security guidance throughout.
+A practical, interactive guide with **96 practice questions** across coding, system design, and customer conversations, with security guidance throughout.
 
 | Choose a track | What you'll find |
 | --- | --- |
-| [Coding](https://sayedsaadmsft.github.io/fde-security.html#coding) | 18 questions: solving approaches, complexity, edge cases, and security considerations |
-| [System design](https://sayedsaadmsft.github.io/fde-security.html#system-design) | 12 questions: ordered design answers, architectures, and trade-offs |
+| [Coding](https://sayedsaadmsft.github.io/fde-security.html#coding) | 43 questions: solving approaches, complexity, edge cases, and security considerations |
+| [System design](https://sayedsaadmsft.github.io/fde-security.html#system-design) | 37 questions: ordered design answers, architectures, and trade-offs |
 | [Boss & customer conversations](https://sayedsaadmsft.github.io/fde-security.html#boss-customers) | 16 questions: customer judgment, safe alternatives, and honest story prompts |
 
 Open the guide on the website for searchable, expandable answers. It is independent practice material, not actual interview questions.
